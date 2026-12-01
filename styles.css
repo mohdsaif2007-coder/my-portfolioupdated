@@ -1,0 +1,127 @@
+.Portfolio{
+    Background: #051C24;
+    height: 90%;
+    width: 90%;
+    padding: 10px;
+    margin-left: 57px;
+    border-radius: 20px;
+    margin-top: 25px;
+    box-shadow: 0px 5px 30px 5px Black;
+    font-family: arial;
+    
+}
+
+ul li{
+    list-style-type: none;
+    padding: 10px;
+    margin-left: 15px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.484);
+}
+ul li a:hover{
+    color: #00ffdd;
+}
+
+.main{
+    display: inline-flex;
+    padding: 10px;
+    height: 35px;
+    width: 30%; 
+    margin: 0px;
+    border-radius: 20px;
+    margin-left: 650px;
+} 
+
+
+body{
+    background: #00ffdd;
+background: linear-gradient(0deg, rgba(0, 255, 221, 1) 0%, rgba(5, 28, 36, 1) 57%);
+}
+
+.p_1{
+    color: white;
+    font-size: 18px;
+    margin-left: 40px;
+    margin-top: -25px;
+}
+
+.p_2{
+    color: white;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-top: 120px;
+}
+
+.p_3{
+    color: white;
+    font-size: 30px;
+    margin-left: 40px;
+    margin-top: -10px;
+}
+
+.p_4{
+    color: white;
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -20px;
+
+}
+.p_4_1{
+    color: #08f5f5;
+    font-size: 20px;
+    margin-left: 197px;
+    margin-top: -23px;
+
+}
+
+.p_5{
+    color: white;
+    font-size: 13px;
+    margin-left: 40px;
+    margin-top: -8px;
+
+}
+
+.p_6{
+    margin-left: 40px;
+    margin-top: 20px;
+    height: 15px;
+    width: 100px;
+    display: inline-flex;
+    border-radius: 20px;
+    padding: 5px;
+    Background: #051C24;
+    box-shadow: 0px 5px 30px 5px Black;
+}
+
+.button{
+    color: rgb(232, 226, 226);
+    font-size: 12px;
+    margin-left: 10px;
+    margin-top: 1px;
+    text-decoration: none;
+    display: inline-flex;
+}
+
+.p_6:hover{
+    background: #08f5f5;
+}
+
+.button:hover{
+    color: black;
+}
+
+.p_7{
+    background-image:url("F://MS Portfolio//mohd_saif.jpeg");
+        height: 220px;
+        width: 220px;
+        background-size: cover;
+        border-radius: 50%;
+        margin-left: 730px;
+        margin-top: -220px;
+        BOX-SHADOW:0px 5px 25px 5px  #00ffdd;
+
+}

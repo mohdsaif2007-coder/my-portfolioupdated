@@ -1,0 +1,77 @@
+.Portfolio{
+    Background: #051C24;
+    height: 90%;
+    width: 90%;
+    padding: 10px;
+    margin-left: 57px;
+    border-radius: 20px;
+    margin-top: 25px;
+    box-shadow: 0px 5px 30px 5px Black;
+    font-family: arial;
+    
+}
+
+ul li{
+    list-style-type: none;
+    padding: 10px;
+    margin-left: 15px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.484);
+}
+ul li a:hover{
+    color: #00ffdd;
+}
+
+.main{
+    display: inline-flex;
+    padding: 10px;
+    height: 35px;
+    width: 30%; 
+    margin: 0px;
+    border-radius: 20px;
+    margin-left: 650px;
+} 
+
+
+body{
+    background: #00ffdd;
+background: linear-gradient(0deg, rgba(0, 255, 221, 1) 0%, rgba(5, 28, 36, 1) 57%);
+}
+
+.p_1{
+    color: white;
+    font-size: 18px;
+    margin-left: 40px;
+    margin-top: -25px;
+}
+
+.head{
+    color:  #00ffdd;
+    font-size: 30px;
+    margin-left: 40px;
+    margin-top: 80px;
+}
+
+.p_2{
+    color: white;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-top: 10px;
+    text-align: justify;
+    font-family: arial;
+}
+
+
+/* .p_3{
+    background-image:url("C:\\Users\\admin\\Downloads\\saif (2).jpeg");
+        height: 220px;
+        width: 220px;
+        background-size: cover;
+        border-radius: 50%;
+        margin-left: 680px;
+        margin-top: -230px;
+        BOX-SHADOW:0px 5px 25px 5px  #00ffdd;
+} */
